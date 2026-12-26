@@ -1,0 +1,27 @@
+{
+  "name": "Trang Sách",
+  "short_name": "Trang Sách",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9f9f7",
+  "theme_color": "#f9f9f7",
+  "icons": [
+    {
+      "src": "./app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "./",
+  "description": "Ứng dụng đọc sách trắng đen, nghe sách và quản lý thư viện cá nhân.",
+  "orientation": "any"
+}
